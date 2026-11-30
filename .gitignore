@@ -14,7 +14,6 @@ __pycache__/
 venv/
 
 # 数据与临时产物（原始数据不进仓库，仅保留汇总 CSV）
-*.mp4
 *.avi
 *.mkv
 *.npy
@@ -26,3 +25,6 @@ datasets/
 raw/
 tmp/
 *.log
+
+# 主页宣传用视频 / 图片素材在 assets/ 下保留提交
+!assets/**
