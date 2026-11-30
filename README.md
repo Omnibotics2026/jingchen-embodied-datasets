@@ -5,14 +5,14 @@
 
   **Jingchen Embodied AI Datasets** · 真机遥操作 · 第一视角（EGO）· 真实人工采集
 
-  ![robots](https://img.shields.io/badge/机器人构型-16种-1f6feb?style=flat-square)
+  ![robots](https://img.shields.io/badge/真机构型-16种-1f6feb?style=flat-square)
   ![robot-episodes](https://img.shields.io/badge/遥操作任务条数-1,119,781条-1f6feb?style=flat-square)
   ![robot-hours](https://img.shields.io/badge/真机参考时长-15,563.03h-0d9488?style=flat-square)
   ![ego-hours](https://img.shields.io/badge/EGO参考时长-11,743.81h-7c3aed?style=flat-square)
-  ![fps](https://img.shields.io/badge/采集帧率-30fps-lightgrey?style=flat-square)
+  ![fps](https://img.shields.io/badge/真机采集帧率-30fps-lightgrey?style=flat-square)
 </div>
 
-> 面向具身智能研究的真实场景数据集。真机遥操作数据覆盖 **16 种机器人构型、108 项任务明细、1,119,781 条记录、15,563.03 小时**；EGO 第一视角数据覆盖 **8 个采集项目、11,743.81 小时**。全部数据由真实人工采集，非仿真、非合成。
+> 面向具身智能研究的真实场景数据集。真机遥操作数据覆盖 **16 种机器人构型、108 项任务明细，任务条数 1,119,781，参考时长 15,563.03 小时**；EGO 第一视角数据覆盖 **8 个采集项目，参考时长 11,743.81 小时**。全部数据为真实人工采集，非仿真、非合成。
 
 ---
 
