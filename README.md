@@ -227,6 +227,13 @@ EGO 第一视角数据记录人手操作与场景漫游，覆盖生活、工业�
 - **药瓶与医疗辅助**：药瓶夹取 / 码放 / 摆放 / 装盒、拿药瓶、药品与效期管理
 - **搭建与操作**：搭积木、摆放 / 夹 / 抓积木、夹乐高；电器控制；按按钮、插插排 / 插座 / 插板；拧门锁 / 拧钥匙；点燃蜡烛；修枝育苗；文件递送与接收；文字书写
 
+**任务组合汇总表**
+
+按任务名称组合汇总的明细项数、任务条数、参考时长与单条平均时长，见以下两张表：
+
+- 真机遥操作任务组合汇总表（66 组任务组合，覆盖 108 项明细）：[data/task-summary-robot.csv](data/task-summary-robot.csv)
+- EGO 任务组合汇总表（9 组任务组合，覆盖指套 / V3 共 12 项明细）：[data/task-summary-ego.csv](data/task-summary-ego.csv)
+
 **任务缩略图**
 
 > 以下位置将展示代表性任务的单帧缩略图；公司提供任务视频 / 单帧后，逐张替换本占位图。
@@ -282,3 +289,5 @@ EGO 第一视角数据记录人手操作与场景漫游，覆盖生活、工业�
 | --- | --- |
 | [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 真机遥操作 108 项任务明细：构型、臂型、末端、场景层级、任务条数、参考时长、单条平均时长（秒）、帧率、相机、分辨率、力觉 |
 | [data/ego-task-catalog.csv](data/ego-task-catalog.csv) | 数采指套 / V3 共 12 项任务明细 |
+| [data/task-summary-robot.csv](data/task-summary-robot.csv) | 真机遥操作任务组合汇总：66 组任务组合的明细项数、任务条数、参考时长、单条平均时长 |
+| [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO 任务组合汇总：9 组任务组合的明细项数、任务条数、参考时长、单条平均时长 |
