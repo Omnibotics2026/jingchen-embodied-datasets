@@ -199,7 +199,7 @@ EGO 第一视角数据记录人手操作与场景漫游，覆盖生活、工业�
 **采集项目与规模**
 
 - 共 8 个采集项目：大疆（Action 5 Pro / Action 6）、RGB 带深度数据、RGB、Insta360、空间采集、EGO-EXO、数采指套、数采指套 V3，参考时长合计 11,743.81 小时。
-- 数采指套与指套 V3 记录到任务名称与任务条数，共 6,292 条；其余六个采集项目按项目合计参考时长统计。
+- 数采指套与指套 V3 记录到任务名称与任务条数，共 6,292 条；其余六个采集项目按项目合计参考时长与场景覆盖统计。
 
 **采集配置**
 
@@ -208,9 +208,9 @@ EGO 第一视角数据记录人手操作与场景漫游，覆盖生活、工业�
 - 空间采集：手持 1 路图像相机，覆盖教育、工业、生活、服务多类子场景。
 - Insta360、EGO-EXO：第一视角场景记录，覆盖生活、工业、服务多类子场景。
 
-**任务明细**
+**数据明细表**
 
-数采指套 / 指套 V3 共 12 项任务明细见 [data/ego-task-catalog.csv](data/ego-task-catalog.csv)。
+全部 8 个 EGO 采集项目的场景覆盖、采集配置与任务明细见 [data/ego-catalog.csv](data/ego-catalog.csv)。
 
 ---
 
@@ -288,6 +288,6 @@ EGO 第一视角数据记录人手操作与场景漫游，覆盖生活、工业�
 | 文件 | 内容 |
 | --- | --- |
 | [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 真机遥操作 108 项任务明细：构型、臂型、末端、场景层级、任务条数、参考时长、单条平均时长（秒）、帧率、相机、分辨率、力觉 |
-| [data/ego-task-catalog.csv](data/ego-task-catalog.csv) | 数采指套 / V3 共 12 项任务明细 |
+| [data/ego-catalog.csv](data/ego-catalog.csv) | 全部 8 个 EGO 采集项目：场景覆盖、采集配置、任务条数、参考时长与单条平均时长 |
 | [data/task-summary-robot.csv](data/task-summary-robot.csv) | 真机遥操作任务组合汇总：66 组任务组合的明细项数、任务条数、参考时长、单条平均时长 |
 | [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO 任务组合汇总：9 组任务组合的明细项数、任务条数、参考时长、单条平均时长 |
