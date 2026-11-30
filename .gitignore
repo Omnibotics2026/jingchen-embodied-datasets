@@ -1,0 +1,28 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 数据与临时产物（原始数据不进仓库，仅保留汇总 CSV）
+*.mp4
+*.avi
+*.mkv
+*.npy
+*.npz
+*.bag
+*.hdf5
+*.h5
+datasets/
+raw/
+tmp/
+*.log
