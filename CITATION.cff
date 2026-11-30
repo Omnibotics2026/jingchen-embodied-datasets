@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Jingchen Embodied AI Datasets: Real-World Robot Teleoperation and Egocentric Data"
+abstract: >-
+  面向具身智能研究的真实采集数据集，包含 16 种机器人构型的真机遥操作轨迹
+  （1,119,781 条、15,563 小时）与 8 个项目的第一视角场景数据（11,744 小时），
+  覆盖生活、工业、服务、教育场景，提供 RGB、深度、关节角、末端位姿、
+  夹爪/手部状态与力觉等多模态同步数据。
+authors:
+  - name: "Jingchen Digital Intelligence"
+type: dataset
+version: 0.1.0
+date-released: "2026-11-30"
+license: "LicenseRef-Proprietary"
+keywords:
+  - embodied AI
+  - robot learning
+  - teleoperation
+  - imitation learning
+  - egocentric data
+  - manipulation
+  - multimodal dataset
+url: "https://github.com/<org>/<repo>"
+repository-code: "https://github.com/<org>/<repo>"
+# TODO(发布前补齐)：正式作者署名顺序、机构全称、DOI、许可 SPDX 标识、仓库地址
