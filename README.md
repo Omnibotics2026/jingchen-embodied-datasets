@@ -7,9 +7,9 @@
 
   ![robots](https://img.shields.io/badge/Robot%20configurations-16-1f6feb?style=flat-square)
   ![robot-episodes](https://img.shields.io/badge/Teleoperation%20episodes-1,119,781-1f6feb?style=flat-square)
-  ![robot-hours](https://img.shields.io/badge/Real-robot%20duration-15,563.03h-0d9488?style=flat-square)
+  ![robot-hours](https://img.shields.io/badge/Real%20robot%20duration-15,563.03h-0d9488?style=flat-square)
   ![ego-hours](https://img.shields.io/badge/EGO%20duration-11,743.81h-7c3aed?style=flat-square)
-  ![fps](https://img.shields.io/badge/Real-robot%20frame%20rate-30fps-lightgrey?style=flat-square)
+  ![fps](https://img.shields.io/badge/Real%20robot%20frame%20rate-30fps-lightgrey?style=flat-square)
 </div>
 
 > A real-scene dataset for embodied AI research. The real-robot teleoperation data cover **16 robot configurations, 108 detailed task entries, 1,119,781 task episodes, and 15,563.03 reference hours**; the egocentric (EGO) first-person data cover **8 collection projects with 11,743.81 reference hours**. All data were collected by real human operators; neither simulation nor synthetic data are used.
