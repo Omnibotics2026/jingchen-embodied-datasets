@@ -1,10 +1,10 @@
-﻿任务内容,明细项数,任务条数,参考时长(h),单条平均时长(秒)
-装配工具、拿零件、拿放胶管、拿胶管、拧瓶盖,1,2283,33.8727,53.41
-拿药瓶,2,1373,21.0841,55.28
-搭积木,2,1351,20.4603,54.52
-叠衣服,1,458,6.5855,51.76
-打包零件,1,354,5.8007,58.99
-拧瓶盖、拿胶管、拿零件,1,179,1.8558,37.32
-按按钮、插插排、插插座、插插板,1,140,0.5460,14.04
-拿鸡蛋,2,84,0.4962,21.27
-拧门锁、拧钥匙,1,70,0.2784,14.32
+﻿Task combination,Detailed entries,Task episodes,Reference duration (h),Avg. episode duration (s)
+"Assemble tools, Pick part, Pick and place rubber tube, Pick rubber tube, Twist bottle cap",1,2283,33.8727,53.41
+Pick medicine bottle,2,1373,21.0841,55.28
+Build blocks,2,1351,20.4603,54.52
+Fold clothes,1,458,6.5855,51.76
+Pack parts,1,354,5.8007,58.99
+"Twist bottle cap, Pick rubber tube, Pick part",1,179,1.8558,37.32
+"Press button, Insert power strip, Insert socket, Insert plug board",1,140,0.5460,14.04
+Pick egg,2,84,0.4962,21.27
+"Twist door lock, Twist key",1,70,0.2784,14.32

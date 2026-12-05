@@ -1,34 +1,34 @@
-﻿数据项目,场景类别,场景,子场景,任务名称,末端执行器,力觉,相机数量位置,相机像素,深度数量位置,深度像素,帧率,任务条数,参考时长(h),单条平均时长(秒)
-大疆（action 5pro/action 6）,生活,家政,家庭、桌面,,人手,无,头部1,,,,,,3330.21,
-RGB带深度数据,生活,家政,家庭,,人手,,头部1,,,,,,877.87,
-RGB,生活,家政,家庭,,人手,,头部1,,,,,,2491.22,
-Insta360,生活,办公,家庭,,,,,,,,,,3513.67,
-空间采集,教育,学校,教学空间,,无,,手持1,,,,,,692.06,
-空间采集,工业,工厂,仓库,,无,,手持1,,,,,,,
-空间采集,生活,办公,个人工作区,,无,,手持1,,,,,,,
-空间采集,工业,工厂,工厂车间,,无,,手持1,,,,,,,
-空间采集,生活,门厅,半室外过渡区域,,无,,手持1,,,,,,,
-空间采集,生活,办公,行政支持区,,无,,手持1,,,,,,,
-空间采集,服务,工坊,创意工坊,,无,,手持1,,,,,,,
-空间采集,服务,医疗,医疗服务空间,,无,,手持1,,,,,,,
-空间采集,生活,房间,室内空间,,无,,手持1,,,,,,,
-EGO-EXO,生活,家政,文教办公住宿,,,,,,,,,,747.8,
-EGO-EXO,服务,医疗,医疗类（医院、药房）,,,,,,,,,,,
-EGO-EXO,工业,工厂,仓储物流类（饮食）,,,,,,,,,,,
-EGO-EXO,服务,商铺,零售商铺类（超市、商店）,,,,,,,,,,,
-EGO-EXO,服务,商铺,生活服务维修（五金、维修）,,,,,,,,,,,
-EGO-EXO,服务,食品店,饮食品类（面点、餐馆）,,,,,,,,,,,
-EGO-EXO,工业,工厂,生产车间,,,,,,,,,,,
-EGO-EXO,工业,工厂,工业制造车间,,,,,,,,,,,
-数采指套,工业,工厂,生产车间,装配工具、拿零件、拿放胶管、拿胶管、拧瓶盖,人手,有,头部1,1920*1080,头部1,848*480,30fps,2283,33.8727,53.41
-数采指套,工业,工厂,装配线,打包零件,人手,有,头部1,1920*1080,头部1,848*480,30fps,354,5.8007,58.99
-数采指套,生活,医疗与药店,药店,拿药瓶,人手,有,头部1,1920*1080,头部1,848*480,30fps,1314,20.1667,55.25
-数采指套,生活,家政,家庭整理,叠衣服,人手,有,头部1,1920*1080,头部1,848*480,30fps,458,6.5855,51.76
-数采指套,生活,教育与培训,玩具屋,搭积木,人手,有,头部1,1920*1080,头部1,848*480,30fps,1313,19.9961,54.83
-数采指套,服务,零售与消费品,超市,拿鸡蛋,人手,有,头部1,1920*1080,头部1,848*480,30fps,14,0.2461,63.28
-数采指套V3,工业,工厂,生产车间,拧瓶盖、拿胶管、拿零件,人手,有,头部1,1920*1080,头部1,848*480,30fps,179,1.8558,37.32
-数采指套V3,生活,办公场景,办公室,按按钮、插插排、插插座、插插板,人手,有,头部1,1920*1080,头部1,848*480,30fps,140,0.546,14.04
-数采指套V3,生活,医疗与药店,药店,拿药瓶,人手,有,头部1,1920*1080,头部1,848*480,30fps,59,0.9174,55.97
-数采指套V3,生活,家政,家庭,拧门锁、拧钥匙,人手,有,头部1,1920*1080,头部1,848*480,30fps,70,0.2784,14.32
-数采指套V3,生活,教育与培训,玩具屋,搭积木,人手,有,头部1,1920*1080,头部1,848*480,30fps,38,0.4643,43.98
-数采指套V3,服务,零售与消费品,超市,拿鸡蛋,人手,有,头部1,1920*1080,头部1,848*480,30fps,70,0.2501,12.86
+﻿Project,Scene category,Scene,Sub-scene,Task description,End effector,Force/tactile,Cameras (count & placement),Camera resolution,Depth cameras (count & placement),Depth resolution,Frame rate,Task episodes,Reference duration (h),Avg. episode duration (s)
+DJI (Action 5 Pro / Action 6),Household,Household chores,"Home, desktop",,Human hand,No,1 head,,,,,,3330.21,
+RGB with depth,Household,Household chores,Home,,Human hand,,1 head,,,,,,877.87,
+RGB,Household,Household chores,Home,,Human hand,,1 head,,,,,,2491.22,
+Insta360,Household,Office,Home,,,,,,,,,,3513.67,
+Spatial capture,Education,School,Teaching space,,None,,1 handheld,,,,,,692.06,
+Spatial capture,Industrial,Factory,Warehouse,,None,,1 handheld,,,,,,,
+Spatial capture,Household,Office,Personal work area,,None,,1 handheld,,,,,,,
+Spatial capture,Industrial,Factory,Factory workshop,,None,,1 handheld,,,,,,,
+Spatial capture,Household,Foyer,Semi-outdoor transition area,,None,,1 handheld,,,,,,,
+Spatial capture,Household,Office,Administrative support area,,None,,1 handheld,,,,,,,
+Spatial capture,Service,Workshop,Creative workshop,,None,,1 handheld,,,,,,,
+Spatial capture,Service,Healthcare,Healthcare service space,,None,,1 handheld,,,,,,,
+Spatial capture,Household,Room,Indoor space,,None,,1 handheld,,,,,,,
+EGO-EXO,Household,Household chores,Education-office-residential,,,,,,,,,,747.8,
+EGO-EXO,Service,Healthcare,"Medical (hospital, pharmacy)",,,,,,,,,,,
+EGO-EXO,Industrial,Factory,Warehousing logistics (food),,,,,,,,,,,
+EGO-EXO,Service,Shop,"Retail shops (supermarket, store)",,,,,,,,,,,
+EGO-EXO,Service,Shop,"Life-services repair (hardware, repair)",,,,,,,,,,,
+EGO-EXO,Service,Food store,"Food categories (pastry, restaurant)",,,,,,,,,,,
+EGO-EXO,Industrial,Factory,Production workshop,,,,,,,,,,,
+EGO-EXO,Industrial,Factory,Industrial manufacturing workshop,,,,,,,,,,,
+Data-collection glove,Industrial,Factory,Production workshop,"Assemble tools, Pick part, Pick and place rubber tube, Pick rubber tube, Twist bottle cap",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,2283,33.8727,53.41
+Data-collection glove,Industrial,Factory,Assembly line,Pack parts,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,354,5.8007,58.99
+Data-collection glove,Household,Pharmacy & healthcare,Pharmacy,Pick medicine bottle,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,1314,20.1667,55.25
+Data-collection glove,Household,Household chores,Household tidying,Fold clothes,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,458,6.5855,51.76
+Data-collection glove,Household,Education & training,Toy house,Build blocks,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,1313,19.9961,54.83
+Data-collection glove,Service,Retail & consumer goods,Supermarket,Pick egg,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,14,0.2461,63.28
+Data-collection glove V3,Industrial,Factory,Production workshop,"Twist bottle cap, Pick rubber tube, Pick part",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,179,1.8558,37.32
+Data-collection glove V3,Household,Office setting,Office,"Press button, Insert power strip, Insert socket, Insert plug board",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,140,0.546,14.04
+Data-collection glove V3,Household,Pharmacy & healthcare,Pharmacy,Pick medicine bottle,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,59,0.9174,55.97
+Data-collection glove V3,Household,Household chores,Home,"Twist door lock, Twist key",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,70,0.2784,14.32
+Data-collection glove V3,Household,Education & training,Toy house,Build blocks,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,38,0.4643,43.98
+Data-collection glove V3,Service,Retail & consumer goods,Supermarket,Pick egg,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,70,0.2501,12.86

@@ -1,293 +1,293 @@
 <div align="center">
-  <img src="assets/banner.png" alt="景辰数智具身智能数据集" width="100%">
+  <img src="assets/banner.png" alt="Jingchen Embodied AI Datasets" width="100%">
 
-  # 景辰数智具身智能数据集
+  # Jingchen Embodied AI Datasets
 
-  **Jingchen Embodied AI Datasets** · 真机遥操作 · 第一视角（EGO）· 真实人工采集
+  **Jingchen Embodied AI Datasets** · Real-robot teleoperation · Egocentric (EGO) first-person · Collected by real human operators
 
-  ![robots](https://img.shields.io/badge/真机构型-16种-1f6feb?style=flat-square)
-  ![robot-episodes](https://img.shields.io/badge/遥操作任务条数-1,119,781条-1f6feb?style=flat-square)
-  ![robot-hours](https://img.shields.io/badge/真机参考时长-15,563.03h-0d9488?style=flat-square)
-  ![ego-hours](https://img.shields.io/badge/EGO参考时长-11,743.81h-7c3aed?style=flat-square)
-  ![fps](https://img.shields.io/badge/真机采集帧率-30fps-lightgrey?style=flat-square)
+  ![robots](https://img.shields.io/badge/Robot%20configurations-16-1f6feb?style=flat-square)
+  ![robot-episodes](https://img.shields.io/badge/Teleoperation%20episodes-1,119,781-1f6feb?style=flat-square)
+  ![robot-hours](https://img.shields.io/badge/Real-robot%20duration-15,563.03h-0d9488?style=flat-square)
+  ![ego-hours](https://img.shields.io/badge/EGO%20duration-11,743.81h-7c3aed?style=flat-square)
+  ![fps](https://img.shields.io/badge/Real-robot%20frame%20rate-30fps-lightgrey?style=flat-square)
 </div>
 
-> 面向具身智能研究的真实场景数据集。真机遥操作数据覆盖 **16 种机器人构型、108 项任务明细，任务条数 1,119,781，参考时长 15,563.03 小时**；EGO 第一视角数据覆盖 **8 个采集项目，参考时长 11,743.81 小时**。全部数据为真实人工采集，非仿真、非合成。
+> A real-scene dataset for embodied AI research. The real-robot teleoperation data cover **16 robot configurations, 108 detailed task entries, 1,119,781 task episodes, and 15,563.03 reference hours**; the egocentric (EGO) first-person data cover **8 collection projects with 11,743.81 reference hours**. All data were collected by real human operators; neither simulation nor synthetic data are used.
 
 ---
 
-## 目录
+## Table of Contents
 
-- [一、数据集概览](#一数据集概览)
-- [二、场景覆盖](#二场景覆盖)
-- [三、真机遥操作构型与采集配置](#三真机遥操作构型与采集配置)
-- [四、EGO 第一视角数据](#四ego-第一视角数据)
-- [五、任务与操作类型](#五任务与操作类型)
-- [六、采集模态与数据组织](#六采集模态与数据组织)
-- [七、样例与获取](#七样例与获取)
-- [八、许可](#八许可)
-- [九、引用](#九引用)
-- [附：仓库文件索引](#附仓库文件索引)
+- [1. Dataset Overview](#1-dataset-overview)
+- [2. Scene Coverage](#2-scene-coverage)
+- [3. Real-Robot Configurations and Collection Setup](#3-real-robot-configurations-and-collection-setup)
+- [4. Egocentric (EGO) First-Person Data](#4-egocentric-ego-first-person-data)
+- [5. Tasks and Operation Types](#5-tasks-and-operation-types)
+- [6. Collection Modalities and Data Organization](#6-collection-modalities-and-data-organization)
+- [7. Samples and Access](#7-samples-and-access)
+- [8. License](#8-license)
+- [9. Citation](#9-citation)
+- [Appendix: Repository File Index](#appendix-repository-file-index)
 
 ---
 
-## 一、数据集概览
+## 1. Dataset Overview
 
-数据分为**真机遥操作数据**与**EGO 第一视角数据**两部分，采集方式均为真实人工采集。
+The dataset consists of two parts: **real-robot teleoperation data** and **egocentric (EGO) first-person data**, both collected by real human operators.
 
-| 数据组成 | 任务条数 | 参考时长(h) | 覆盖场景 |
+| Dataset part | Task episodes | Reference duration (h) | Covered scenes |
 | --- | ---: | ---: | --- |
-| 真机遥操作数据 | 1,119,781 | 15,563.03 | 生活 / 工业 / 服务 |
-| EGO 第一视角数据 | 6,292（指套 / V3） | 11,743.81 | 生活 / 工业 / 服务 / 教育 |
+| Real-robot teleoperation data | 1,119,781 | 15,563.03 | Household / Industrial / Service |
+| Egocentric (EGO) first-person data | 6,292 (glove / V3) | 11,743.81 | Household / Industrial / Service / Education |
 
-**口径说明**
+**Notes on conventions**
 
-1. 任务条数指数据记录数量，不等同于任务种类数量；一项明细包含多个任务名称时，其任务条数与参考时长为该明细的合计值。
-2. 参考时长单位为小时（h），表内参考时长保留两位小数；合计使用未取整数值计算，展示值逐项相加可能存在末位舍入差异。
+1. Task episodes count the number of data records; this is not the same as the number of task types. When one detailed entry covers multiple task names, its episode count and reference duration are the aggregated values for that entry.
+2. Reference duration is measured in hours (h) and rounded to two decimal places in the tables; totals are computed from unrounded values, so summing the displayed figures may produce minor last-digit rounding differences.
 
 ---
 
-## 二、场景覆盖
+## 2. Scene Coverage
 
-### 2.1 真机遥操作数据
+### 2.1 Real-Robot Teleoperation Data
 
-真机遥操作数据按 **场景类别 → 场景 → 子场景** 三级组织，场景类别共三类。
+The real-robot teleoperation data are organized in a three-level hierarchy: **scene category → scene → sub-scene**, covering three scene categories.
 
-**场景类别汇总**
+**Scene category summary**
 
-| 场景类别 | 任务条数 | 参考时长(h) |
+| Scene category | Task episodes | Reference duration (h) |
 | --- | ---: | ---: |
-| 生活 | 648,731 | 9,743.54 |
-| 工业 | 348,574 | 4,365.40 |
-| 服务 | 122,476 | 1,454.09 |
-| **合计** | **1,119,781** | **15,563.03** |
+| Household | 648,731 | 9,743.54 |
+| Industrial | 348,574 | 4,365.40 |
+| Service | 122,476 | 1,454.09 |
+| **Total** | **1,119,781** | **15,563.03** |
 
-**场景层级明细**
+**Scene-level breakdown**
 
-| 场景类别 | 场景 | 子场景 | 任务条数 | 参考时长(h) |
+| Scene category | Scene | Sub-scene | Task episodes | Reference duration (h) |
 | --- | --- | --- | ---: | ---: |
-| 生活 | 办公 | 办公厅、办公室 | 3,006 | 39.81 |
-|  | 医疗 | 医院、药房 | 2,201 | 7.63 |
-|  | 教育 | 客厅、书房 | 50,802 | 891.09 |
-|  | 家政 | 家庭（客厅、餐厅等） | 518,230 | 7,040.60 |
-|  | 家政 | 房间（客厅、餐厅等） | 2,819 | 58.91 |
-|  | 医疗与药店 | 药店 | 3,991 | 65.44 |
-|  | 家政 | 家庭整理 | 16,640 | 544.10 |
-|  | 家政 | 餐厅 | 40,003 | 877.52 |
-|  | 教育与培训 | 积木搭建 | 1,601 | 20.21 |
-|  | 创意手工作坊 | 手工蜡烛工坊 | 7,497 | 163.44 |
-|  | 办公场景 | 办公室 | 1,860 | 29.57 |
-|  | 美容与个人洗护 | 美容院 | 47 | 2.51 |
-|  | 家政 | 客厅 | 34 | 2.72 |
-| 工业 | 物流 | 分拣站 | 87,620 | 828.82 |
-|  | 田园 | 操作间 | 1,040 | 8.51 |
-|  | 工厂 | 生产车间 | 257,083 | 3,482.16 |
-|  | 工厂 | 包装线 | 737 | 11.41 |
-|  | 工厂 | 装配线 | 30 | 0.99 |
-|  | 物流运输 | 物流仓库 | 2,064 | 33.51 |
-| 服务 | 商超零售 | 超市 | 113,196 | 1,133.85 |
-|  | 零售与消费品 | 超市 | 9,164 | 313.38 |
-|  | 家政 | 家庭整理 | 116 | 6.86 |
+| Household | Office | Executive office, office | 3,006 | 39.81 |
+|  | Healthcare | Hospital, pharmacy | 2,201 | 7.63 |
+|  | Education | Living room, study | 50,802 | 891.09 |
+|  | Household chores | Home (living room, dining room, etc.) | 518,230 | 7,040.60 |
+|  | Household chores | Room (living room, dining room, etc.) | 2,819 | 58.91 |
+|  | Pharmacy & healthcare | Pharmacy | 3,991 | 65.44 |
+|  | Household chores | Household tidying | 16,640 | 544.10 |
+|  | Household chores | Dining room | 40,003 | 877.52 |
+|  | Education & training | Block building | 1,601 | 20.21 |
+|  | Creative workshop | Candle-making workshop | 7,497 | 163.44 |
+|  | Office setting | Office | 1,860 | 29.57 |
+|  | Personal care | Beauty salon | 47 | 2.51 |
+|  | Household chores | Living room | 34 | 2.72 |
+| Industrial | Logistics | Sorting station | 87,620 | 828.82 |
+|  | Agriculture | Workshop room | 1,040 | 8.51 |
+|  | Factory | Production workshop | 257,083 | 3,482.16 |
+|  | Factory | Packaging line | 737 | 11.41 |
+|  | Factory | Assembly line | 30 | 0.99 |
+|  | Warehousing & transport | Logistics warehouse | 2,064 | 33.51 |
+| Service | Supermarket retail | Supermarket | 113,196 | 1,133.85 |
+|  | Retail & consumer goods | Supermarket | 9,164 | 313.38 |
+|  | Household chores | Household tidying | 116 | 6.86 |
 
-### 2.2 EGO 第一视角数据
+### 2.2 Egocentric (EGO) First-Person Data
 
-EGO 第一视角数据覆盖 **生活、工业、服务、教育** 四类场景，各采集项目的场景分布如下：
+The EGO first-person data cover four scene categories: **Household, Industrial, Service, and Education**. The scene distribution of each collection project is as follows:
 
-| 数据项目 | 场景类别 | 场景 | 子场景 | 任务条数 | 参考时长(h) |
+| Project | Scene category | Scene | Sub-scene | Task episodes | Reference duration (h) |
 | --- | --- | --- | --- | ---: | ---: |
-| 大疆（Action 5 Pro / Action 6） | 生活 | 家政 | 家庭、桌面 |  | 3,330.21 |
-| RGB 带深度数据 | 生活 | 家政 | 家庭 |  | 877.87 |
-| RGB | 生活 | 家政 | 家庭 |  | 2,491.22 |
-| Insta360 | 生活 | 办公 | 家庭 |  | 3,513.67 |
-| 空间采集 | 教育 / 工业 / 生活 / 服务 | 学校；工厂；办公；门厅；工坊；医疗；房间 | 教学空间；仓库；工厂车间；个人工作区；半室外过渡区域；行政支持区；创意工坊；医疗服务空间；室内空间 |  | 692.06 |
-| EGO-EXO | 工业 / 服务 / 生活 | 家政；医疗；工厂；商铺；食品店 | 文教办公住宿；医疗类（医院、药房）；仓储物流类（饮食）；零售商铺类（超市、商店）；生活服务维修（五金、维修）；饮食品类（面点、餐馆）；生产车间；工业制造车间 |  | 747.80 |
-| 数采指套 | 工业 / 服务 / 生活 | 工厂；医疗与药店；家政；教育与培训；零售与消费品 | 生产车间；装配线；药店；家庭整理；玩具屋；超市 | 5,736 | 86.67 |
-| 数采指套 V3 | 工业 / 服务 / 生活 | 工厂；办公场景；医疗与药店；家政；教育与培训；零售与消费品 | 生产车间；办公室；药店；家庭；玩具屋；超市 | 556 | 4.31 |
+| DJI (Action 5 Pro / Action 6) | Household | Household chores | Home, desktop |  | 3,330.21 |
+| RGB with depth | Household | Household chores | Home |  | 877.87 |
+| RGB | Household | Household chores | Home |  | 2,491.22 |
+| Insta360 | Household | Office | Home |  | 3,513.67 |
+| Spatial capture | Education / Industrial / Household / Service | School; factory; office; foyer; workshop; healthcare; room | Teaching space; warehouse; factory workshop; personal work area; semi-outdoor transition area; administrative support area; creative workshop; healthcare service space; indoor space |  | 692.06 |
+| EGO-EXO | Industrial / Service / Household | Household chores; healthcare; factory; shop; food store | Education-office-residential; medical (hospital, pharmacy); warehousing logistics (food); retail shops (supermarket, store); life-services repair (hardware, repair); food categories (pastry, restaurant); production workshop; industrial manufacturing workshop |  | 747.80 |
+| Data-collection glove | Industrial / Service / Household | Factory; pharmacy & healthcare; household chores; education & training; retail & consumer goods | Production workshop; assembly line; pharmacy; household tidying; toy house; supermarket | 5,736 | 86.67 |
+| Data-collection glove V3 | Industrial / Service / Household | Factory; office setting; pharmacy & healthcare; household chores; education & training; retail & consumer goods | Production workshop; office; pharmacy; home; toy house; supermarket | 556 | 4.31 |
 
-### 2.3 场景实拍图墙
+### 2.3 Scene Photo Wall
 
-> 以下四个位置将分别展示各类场景的实拍照片；公司提供原始图片后，逐张替换本占位图。
+> The four slots below will show real photos of each scene category; the placeholder images will be replaced one by one once the original photos are provided.
 
-| 生活场景实拍图 | 工业场景实拍图 |
+| Household scenes | Industrial scenes |
 | --- | --- |
-| ![生活场景占位](assets/scenes/life.png) | ![工业场景占位](assets/scenes/industry.png) |
-| 家庭、客厅、餐厅、书房、整理收纳、餐饮家务等 | 生产车间、装配线、包装线、分拣站、物流仓库等 |
+| ![Household scene placeholder](assets/scenes/life.png) | ![Industrial scene placeholder](assets/scenes/industry.png) |
+| Home, living room, dining room, study, tidying & storage, cooking and housework, etc. | Production workshop, assembly line, packaging line, sorting station, logistics warehouse, etc. |
 
-| 服务场景实拍图 | 教育场景实拍图 |
+| Service scenes | Education scenes |
 | --- | --- |
-| ![服务场景占位](assets/scenes/service.png) | ![教育场景占位](assets/scenes/education.png) |
-| 商超零售、药房医疗、便民维修、创意工坊等 | 学校教学空间、积木搭建、手工工坊、益智操作等 |
+| ![Service scene placeholder](assets/scenes/service.png) | ![Education scene placeholder](assets/scenes/education.png) |
+| Supermarket retail, pharmacy & healthcare, convenience repair, creative workshop, etc. | School teaching space, block building, handcraft workshop, puzzle-based operation, etc. |
 
-### 2.4 场景演示视频
+### 2.4 Demo Videos
 
-> 以下两个位置将分别播放真机遥操作与第一视角的代表性片段；公司提供原始视频后，逐支替换本占位海报。
+> The two slots below will show representative clips of real-robot teleoperation and first-person recording; the placeholder posters will be replaced once the original videos are provided.
 
-**真机遥操作演示片段**
+**Real-robot teleoperation demo clip**
 
-![真机演示片段占位](assets/video/robot-demo.png)
+![Robot demo clip placeholder](assets/video/robot-demo.png)
 
-单臂 / 双臂机械臂操作原始片段，每支 5–20 秒、一镜到底，用于展示遥操作抓取、装配、分拣、整理等操作过程。
+Raw single-arm / dual-arm robot operation clips, each 5–20 seconds and shot in one take, showing teleoperation tasks such as grasping, assembly, sorting, and tidying.
 
-**EGO 第一视角演示片段**
+**EGO first-person demo clip**
 
-![EGO 第一视角片段占位](assets/video/ego-egocentric.png)
+![EGO first-person clip placeholder](assets/video/ego-egocentric.png)
 
-人手数采指套、手持相机与空间采集第一视角片段，每支 10–30 秒，用于展示第一视角下的家庭、办公、工厂、商铺等场景画面。
+First-person clips from the data-collection glove, handheld cameras, and spatial capture, each 10–30 seconds, showing home, office, factory, and shop scenes from the first-person view.
 
 ---
 
-## 三、真机遥操作构型与采集配置
+## 3. Real-Robot Configurations and Collection Setup
 
-真机遥操作数据涉及 **16 种构型**，采集帧率均为 30fps。
+The real-robot teleoperation data cover **16 configurations**, all collected at 30fps.
 
-| # | 构型 | 臂型 | 末端执行器 | 力觉 | 相机数量位置 | 相机像素 | 深度数量位置 | 深度像素 | 明细项数 | 任务条数 | 参考时长(h) |
+| # | Configuration | Arm type | End effector | Force/tactile | Cameras (count & placement) | Camera resolution | Depth cameras (count & placement) | Depth resolution | Detailed entries | Task episodes | Reference duration (h) |
 | ---: | --- | --- | --- | :---: | --- | --- | --- | --- | ---: | ---: | ---: |
-| 1 | KUAVO |  | 夹爪 / 灵巧手（两组） | 无 | 头部 1、腕部 2 | 848×480 | 头部 1、腕部 2 | 848×480 | 12 | 1,026,881 | 13,342.84 |
-| 2 | 珞石单臂 AR5 + 大寰 | 单臂 | 桌面单臂 + 夹爪 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 10 | 10,606 | 180.33 |
-| 3 | 珞石单臂 AR5 + 因时 | 单臂 | 桌面单臂 + 灵巧手 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 6 | 2,502 | 48.43 |
-| 4 | 珞石单臂 CR7 + 大寰 | 单臂 | 桌面单臂 + 夹爪 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 9 | 9,014 | 216.91 |
-| 5 | 珞石单臂 CR7 + 因时 | 单臂 | 桌面单臂 + 灵巧手 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 2 | 21 | 0.18 |
-| 6 | 珞石单臂 SR5 + 灵巧智能 | 单臂 | 桌面单臂 + 灵巧手 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 1 | 37 | 1.16 |
-| 7 | 珞石单臂 SR5 + 强脑 | 单臂 | 桌面单臂 + 灵巧手 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 5 | 4,263 | 72.41 |
-| 8 | 珞石单臂 SR5 + 因时 | 单臂 | 桌面单臂 + 灵巧手 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 7 | 8,522 | 165.18 |
-| 9 | 珞石双臂 AR5 + 大寰 | 双臂 | 桌面双臂 + 夹爪 | 有 | 头部 1 / 腕部 2 | 640×480 | 头部 1 / 腕部 2 | 640×480 | 10 | 9,674 | 303.45 |
-| 10 | 珞石双臂 AR5 + 因时 | 双臂 | 桌面双臂 + 灵巧手 | 有 | 头部 1 / 腕部 2 | 640×480 | 头部 1 / 腕部 2 | 640×480 | 5 | 2,861 | 68.43 |
-| 11 | 优傲单臂 UR7e + 因时 | 单臂 | 桌面单臂 + 灵巧手 | 有 | 腕部 1 | 640×480 | 腕部 1 | 640×480 | 5 | 1,535 | 18.46 |
-| 12 | 优傲双臂 UR7e + pika | 双臂 | 桌面双臂 + 夹爪 | 有 | 头部 1 / 腕部 2 | 640×480 | 头部 1 / 腕部 2 | 640×480 | 9 | 7,688 | 211.03 |
-| 13 | 优傲双臂 UR7e + 大寰 | 双臂 | 桌面双臂 + 夹爪 | 有 | 头部 1 / 腕部 2 | 640×480 | 头部 1 / 腕部 2 | 640×480 | 8 | 7,266 | 209.23 |
-| 14 | 优傲双臂 UR7e + 因时 | 双臂 | 桌面双臂 + 灵巧手 | 有 | 头部 1 / 腕部 2 | 640×480 | 头部 1 / 腕部 2 | 640×480 | 8 | 21,077 | 562.26 |
-| 15 | 优傲组合式双臂 UR7e + pika | 组合式双臂 | 桌面双臂 + 夹爪 | 有 | 腕部 2 | 640×480 | 腕部 2 | 640×480 | 5 | 2,292 | 37.98 |
-| 16 | 优傲组合式双臂 UR7e + 因时 | 组合式双臂 | 桌面双臂 + 灵巧手 | 有 | 腕部 2 | 640×480 | 腕部 2 | 640×480 | 6 | 5,542 | 124.75 |
-| | **合计** | | | | | | | | **108** | **1,119,781** | **15,563.03** |
+| 1 | KUAVO |  | Gripper / dexterous hand (two groups) | No | 1 head, 2 wrist | 848×480 | 1 head, 2 wrist | 848×480 | 12 | 1,026,881 | 13,342.84 |
+| 2 | ROKAE single-arm AR5 + DH-Robotics | Single-arm | Desktop single arm + gripper | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 10 | 10,606 | 180.33 |
+| 3 | ROKAE single-arm AR5 + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 6 | 2,502 | 48.43 |
+| 4 | ROKAE single-arm CR7 + DH-Robotics | Single-arm | Desktop single arm + gripper | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 9 | 9,014 | 216.91 |
+| 5 | ROKAE single-arm CR7 + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 2 | 21 | 0.18 |
+| 6 | ROKAE single-arm SR5 + DexRobot | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 1 | 37 | 1.16 |
+| 7 | ROKAE single-arm SR5 + BrainCo | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 5 | 4,263 | 72.41 |
+| 8 | ROKAE single-arm SR5 + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 7 | 8,522 | 165.18 |
+| 9 | ROKAE dual-arm AR5 + DH-Robotics | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 10 | 9,674 | 303.45 |
+| 10 | ROKAE dual-arm AR5 + Inspire | Dual-arm | Desktop dual arm + dexterous hand | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 5 | 2,861 | 68.43 |
+| 11 | UR single-arm UR7e + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 5 | 1,535 | 18.46 |
+| 12 | UR dual-arm UR7e + pika | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 9 | 7,688 | 211.03 |
+| 13 | UR dual-arm UR7e + DH-Robotics | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 8 | 7,266 | 209.23 |
+| 14 | UR dual-arm UR7e + Inspire | Dual-arm | Desktop dual arm + dexterous hand | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 8 | 21,077 | 562.26 |
+| 15 | UR modular dual-arm UR7e + pika | Modular dual-arm | Desktop dual arm + gripper | Yes | 2 wrist | 640×480 | 2 wrist | 640×480 | 5 | 2,292 | 37.98 |
+| 16 | UR modular dual-arm UR7e + Inspire | Modular dual-arm | Desktop dual arm + dexterous hand | Yes | 2 wrist | 640×480 | 2 wrist | 640×480 | 6 | 5,542 | 124.75 |
+|  | **Total** |  |  |  |  |  |  |  | **108** | **1,119,781** | **15,563.03** |
 
-**KUAVO 两组末端执行器拆分**
+**KUAVO end-effector breakdown**
 
-| 末端执行器 | 明细项数 | 任务条数 | 参考时长(h) |
+| End effector | Detailed entries | Task episodes | Reference duration (h) |
 | --- | ---: | ---: | ---: |
-| 夹爪 | 8 | 916,872 | 12,266.09 |
-| 灵巧手 | 4 | 110,009 | 1,076.75 |
-| **合计** | **12** | **1,026,881** | **13,342.84** |
+| Gripper | 8 | 916,872 | 12,266.09 |
+| Dexterous hand | 4 | 110,009 | 1,076.75 |
+| **Total** | **12** | **1,026,881** | **13,342.84** |
 
-**配置要点**
+**Setup notes**
 
-- **力觉**：KUAVO 未配力觉；其余 15 种构型标注有力觉采集。
-- **臂型**：15 种珞石 / 优傲构型区分为单臂、双臂与组合式双臂。
-- **数据来源**：全部为真实人工采集，非仿真回放。
+- **Force/tactile sensing**: KUAVO has no force/tactile sensing; the other 15 configurations are annotated as having force/tactile collection.
+- **Arm type**: The 15 ROKAE / UR configurations are divided into single-arm, dual-arm, and modular dual-arm.
+- **Data source**: All data are collected by real human operators, not replayed from simulation.
 
-**构型现场照片**
+**Configuration photos**
 
-> 以下位置将展示 16 种构型的现场照片（本体、末端与工作台），与上方构型表逐行对应；公司提供照片后替换本占位图。
+> The slot below will show on-site photos of the 16 configurations (robot body, end effector, and workbench), corresponding row by row to the configuration table above; the placeholder image will be replaced once photos are provided.
 
-![构型现场照片占位](assets/configs/config-strip.png)
+![Configuration photos placeholder](assets/configs/config-strip.png)
 
-**数据采集现场**
+**Collection sites**
 
-> 以下位置将展示遥操作现场、穿戴 / 手持采集现场、教学空间采集现场的照片；公司提供照片后替换本占位图。
+> The slot below will show photos of the teleoperation site, wearable / handheld collection site, and teaching-space collection site; the placeholder image will be replaced once photos are provided.
 
-![采集现场占位](assets/collection/collection-site.png)
+![Collection site placeholder](assets/collection/collection-site.png)
 
-**任务明细**
+**Task catalog**
 
-真机遥操作数据 108 项任务明细见 [data/robot-task-catalog.csv](data/robot-task-catalog.csv)。
-
----
-
-## 四、EGO 第一视角数据
-
-EGO 第一视角数据记录人手操作与场景漫游，覆盖生活、工业、服务、教育多类场景，用于跨本体学习、动作预训练与场景理解。
-
-**采集项目与规模**
-
-- 共 8 个采集项目：大疆（Action 5 Pro / Action 6）、RGB 带深度数据、RGB、Insta360、空间采集、EGO-EXO、数采指套、数采指套 V3，参考时长合计 11,743.81 小时。
-- 数采指套与指套 V3 记录到任务名称与任务条数，共 6,292 条；其余六个采集项目按项目合计参考时长与场景覆盖统计。
-
-**采集配置**
-
-- 数采指套 / 指套 V3：人手动作与力觉同步记录，头部 1 路图像 1920×1080，头部 1 路深度 848×480，30fps。
-- 大疆（Action 5 Pro / Action 6）、RGB 带深度、RGB：人手操作，头部 1 路图像相机。
-- 空间采集：手持 1 路图像相机，覆盖教育、工业、生活、服务多类子场景。
-- Insta360、EGO-EXO：第一视角场景记录，覆盖生活、工业、服务多类子场景。
-
-**数据明细表**
-
-全部 8 个 EGO 采集项目的场景覆盖、采集配置与任务明细见 [data/ego-catalog.csv](data/ego-catalog.csv)。
+The 108 detailed task entries of the real-robot teleoperation data are available in [data/robot-task-catalog.csv](data/robot-task-catalog.csv).
 
 ---
 
-## 五、任务与操作类型
+## 4. Egocentric (EGO) First-Person Data
 
-根据真机遥操作 108 项任务名称与指套 / V3 任务名称，操作类型可归纳为以下族：
+The EGO first-person data record hand operations and scene roaming across household, industrial, service, and education scenes, supporting cross-embodiment learning, action pretraining, and scene understanding.
 
-- **家庭整理与收纳**：整理、收纳、叠衣服、书本整理、摆放模块、摆放盒子、摆放 / 码放水瓶、摆放瓶罐、收纳水果 / 商品、收纳工具、摆放纸杯 / 纸团、花草养护
-- **清洁与清扫**：清洁、地面清扫、垃圾处理、废纸入篓、纸团抓取、滚筒粘尘、个人清洁
-- **餐饮与厨房操作**：锅具操作、倒水倒汤、搅拌混合、开罐开瓶、调料添加、抓漏勺、抓锅盖、摆盘 / 水果装盘、夹取包子 / 花卷 / 馒头 / 小笼包、抓取食品、夹海苔包装
-- **物品抓取与零售理货**：夹取 / 抓取水果（苹果、香蕉、土豆等）、水瓶、电池、零食、鸡蛋、零件与零散物品；商品码放 / 摆放、库存整理；玩具、玩偶、娃娃、化妆品、模型、水管、夹子等物件夹取
-- **工厂装配与上下料**：上料、下料、装配工具、拿零件、打包零件、拧瓶盖、摆放瓶盖、工具入袋、工具摆放 / 收纳、拆包装、摘包装袋、胶管拿取
-- **物流分拣与搬运**：快递分拣、扫码、夹 / 搬方块、夹正方体、搬运积木、胶管操作
-- **药瓶与医疗辅助**：药瓶夹取 / 码放 / 摆放 / 装盒、拿药瓶、药品与效期管理
-- **搭建与操作**：搭积木、摆放 / 夹 / 抓积木、夹乐高；电器控制；按按钮、插插排 / 插座 / 插板；拧门锁 / 拧钥匙；点燃蜡烛；修枝育苗；文件递送与接收；文字书写
+**Collection projects and scale**
 
-**任务组合汇总表**
+- There are 8 collection projects: DJI (Action 5 Pro / Action 6), RGB with depth, RGB, Insta360, Spatial capture, EGO-EXO, Data-collection glove, and Data-collection glove V3, with a combined reference duration of 11,743.81 hours.
+- The data-collection glove and glove V3 carry task names and episode counts, totaling 6,292 episodes; the other six projects are summarized by project-level reference duration and scene coverage.
 
-按任务名称组合汇总的明细项数、任务条数、参考时长与单条平均时长，见以下两张表：
+**Collection setup**
 
-- 真机遥操作任务组合汇总表（66 组任务组合，覆盖 108 项明细）：[data/task-summary-robot.csv](data/task-summary-robot.csv)
-- EGO 任务组合汇总表（9 组任务组合，覆盖指套 / V3 共 12 项明细）：[data/task-summary-ego.csv](data/task-summary-ego.csv)
+- Data-collection glove / glove V3: hand actions and force/tactile signals recorded synchronously; 1 head RGB stream at 1920×1080 and 1 head depth stream at 848×480, 30fps.
+- DJI (Action 5 Pro / Action 6), RGB with depth, RGB: human-hand operation with 1 head RGB camera.
+- Spatial capture: 1 handheld RGB camera, covering education, industrial, household, and service sub-scenes.
+- Insta360, EGO-EXO: first-person scene recording, covering household, industrial, and service sub-scenes.
 
-**任务缩略图**
+**Data catalog**
 
-> 以下位置将展示代表性任务的单帧缩略图；公司提供任务视频 / 单帧后，逐张替换本占位图。
+The scene coverage, collection setup, and task details of all 8 EGO collection projects are available in [data/ego-catalog.csv](data/ego-catalog.csv).
 
-| 家庭整理与收纳 | 清洁与清扫 | 餐饮与厨房操作 |
+---
+
+## 5. Tasks and Operation Types
+
+Based on the 108 task names in the real-robot teleoperation data and the task names in the glove / V3 data, the operation types can be grouped into the following families:
+
+- **Household tidying & storage**: tidying, storing, folding clothes, book organizing, placing modules, placing boxes, arranging / stacking water bottles, arranging bottles and jars, storing fruit / goods, storing tools, placing paper cups / paper balls, plant care
+- **Cleaning & sweeping**: cleaning, floor sweeping, waste disposal, tossing waste paper into the bin, grasping paper balls, lint-roller dusting, personal cleaning
+- **Dining & kitchen operations**: cookware handling, pouring water / soup, stirring and mixing, opening cans / bottles, adding condiments, grasping ladles, grasping pot lids, plating / fruit plating, picking steamed buns, steamed twisted rolls, steamed bread, and xiaolongbao, grasping food, picking seaweed packages
+- **Object grasping & retail stocking**: grasping / picking fruit (apples, bananas, potatoes, etc.), water bottles, batteries, snacks, eggs, parts and loose items; stocking / arranging goods, inventory organizing; grasping toys, dolls, plush figures, cosmetics, models, pipes, clips, and other objects
+- **Factory assembly & loading/unloading**: feeding, unloading, assembling tools, picking parts, packing parts, twisting bottle caps, placing bottle caps, putting tools into a bag, arranging / storing tools, unwrapping packages, removing packaging bags, picking up rubber tubes
+- **Logistics sorting & carrying**: parcel sorting, barcode scanning, grasping / carrying blocks, grasping cubes, carrying building blocks, rubber tube handling
+- **Medicine bottle & medical assistance**: grasping / stacking / placing / boxing medicine bottles, picking medicine bottles, medication and expiry-date management
+- **Building & manipulation**: building blocks, placing / grasping / picking blocks, grasping Lego; appliance control; pressing buttons, inserting power strips / sockets / plug boards; twisting door locks / keys; lighting candles; pruning and seedling care; document delivery and reception; writing
+
+**Task combination summaries**
+
+The detailed entry counts, task episodes, reference duration, and average episode duration aggregated by task-name combination are in the two tables below:
+
+- Real-robot teleoperation task combination summary (66 task combinations covering 108 detailed entries): [data/task-summary-robot.csv](data/task-summary-robot.csv)
+- EGO task combination summary (9 task combinations covering 12 detailed entries of the glove / V3): [data/task-summary-ego.csv](data/task-summary-ego.csv)
+
+**Task thumbnails**
+
+> The slots below will show single-frame thumbnails of representative tasks; the placeholder images will be replaced one by one once task videos / single frames are provided.
+
+| Household tidying & storage | Cleaning & sweeping | Dining & kitchen operations |
 | --- | --- | --- |
-| ![任务缩略图占位 01](assets/gallery/task-thumb-01.png) | ![任务缩略图占位 02](assets/gallery/task-thumb-02.png) | ![任务缩略图占位 03](assets/gallery/task-thumb-03.png) |
+| ![Task thumbnail placeholder 01](assets/gallery/task-thumb-01.png) | ![Task thumbnail placeholder 02](assets/gallery/task-thumb-02.png) | ![Task thumbnail placeholder 03](assets/gallery/task-thumb-03.png) |
 
-| 物品抓取与理货 | 装配与上下料 | 分拣与搬运 |
+| Object grasping & stocking | Assembly & loading/unloading | Sorting & carrying |
 | --- | --- | --- |
-| ![任务缩略图占位 04](assets/gallery/task-thumb-04.png) | ![任务缩略图占位 05](assets/gallery/task-thumb-05.png) | ![任务缩略图占位 06](assets/gallery/task-thumb-06.png) |
+| ![Task thumbnail placeholder 04](assets/gallery/task-thumb-04.png) | ![Task thumbnail placeholder 05](assets/gallery/task-thumb-05.png) | ![Task thumbnail placeholder 06](assets/gallery/task-thumb-06.png) |
 
 ---
 
-## 六、采集模态与数据组织
+## 6. Collection Modalities and Data Organization
 
-**已确认的采集模态**
+**Confirmed collection modalities**
 
-- 多路 RGB 视频：头部视角与腕部视角（单臂 / 双臂构型按配置布置）。
-- 深度图像：与 RGB 同源、同分辨率、逐帧对齐（已标注项）。
-- 力觉数据：力觉构型含六维力 / 夹持力采集；KUAVO 未配力觉。
-- 手部动作同步：数采指套 / V3 记录人手操作动作与力觉。
+- Multi-stream RGB video: head-view and wrist-view cameras (arranged according to single-arm / dual-arm configuration).
+- Depth images: same source and resolution as the RGB streams, aligned frame by frame (annotated entries).
+- Force/tactile data: configurations with force sensing include six-axis force / gripping force collection; KUAVO has no force sensing.
+- Hand-action synchronization: the data-collection glove / V3 records human-hand actions and force/tactile signals.
 
-数据字段规范、单位、坐标系定义、采样对齐方式与真实目录结构，将随数据集正式发布一并提供。
-
----
-
-## 七、样例与获取
-
-> 以下位置将展示数据样例包预览；样例数据包与下载入口将在正式发布时开放。
-
-![样例包预览占位](assets/sample/sample-placeholder.png)
-
-样例包计划包含：夹爪构型、灵巧手构型、数采指套、EGO-EXO 记录各一条，保留原始目录结构。
+Data field specifications, units, coordinate-system definitions, sampling alignment, and the real directory structure will be provided together with the official dataset release.
 
 ---
 
-## 八、许可
+## 7. Samples and Access
 
-本仓库为数据集介绍框架。数据使用许可与版权口径以正式发布时的公司书面协议为准，届时将在本节与 [`LICENSE`](LICENSE) 文件中明确许可协议类型、商用口径、申请方式与二次分发规则。
+> The slot below will show a preview of the sample data pack; sample data packs and the download entry will be opened at the official release.
 
----
+![Sample pack preview placeholder](assets/sample/sample-placeholder.png)
 
-## 九、引用
-
-数据集正式中英文名称、作者与机构署名顺序、DOI 与 BibTeX 引用信息，将在数据集正式发布时于本节公布。
+The sample pack is planned to contain one complete record each of: gripper configuration, dexterous-hand configuration, data-collection glove, and EGO-EXO, preserving the original directory structure.
 
 ---
 
-## 附：仓库文件索引
+## 8. License
 
-| 文件 | 内容 |
+This repository currently serves as a dataset introduction framework. The data usage license and copyright terms are subject to the company's written agreement at the official release; the license type, commercial-use terms, application procedure, and redistribution rules will be specified in this section and in the [`LICENSE`](LICENSE) file at that time.
+
+---
+
+## 9. Citation
+
+The official English and Chinese dataset names, author and institution attribution order, DOI, and BibTeX citation information will be announced in this section upon the official dataset release.
+
+---
+
+## Appendix: Repository File Index
+
+| File | Contents |
 | --- | --- |
-| [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 真机遥操作 108 项任务明细：构型、臂型、末端、场景层级、任务条数、参考时长、单条平均时长（秒）、帧率、相机、分辨率、力觉 |
-| [data/ego-catalog.csv](data/ego-catalog.csv) | 全部 8 个 EGO 采集项目：场景覆盖、采集配置、任务条数、参考时长与单条平均时长 |
-| [data/task-summary-robot.csv](data/task-summary-robot.csv) | 真机遥操作任务组合汇总：66 组任务组合的明细项数、任务条数、参考时长、单条平均时长 |
-| [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO 任务组合汇总：9 组任务组合的明细项数、任务条数、参考时长、单条平均时长 |
+| [data/robot-task-catalog.csv](data/robot-task-catalog.csv) | 108 detailed task entries of the real-robot teleoperation data: configuration, arm type, end effector, scene hierarchy, task episodes, reference duration, average episode duration (s), frame rate, cameras, resolution, force/tactile sensing |
+| [data/ego-catalog.csv](data/ego-catalog.csv) | All 8 EGO collection projects: scene coverage, collection setup, task episodes, reference duration, and average episode duration |
+| [data/task-summary-robot.csv](data/task-summary-robot.csv) | Real-robot teleoperation task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 66 task combinations |
+| [data/task-summary-ego.csv](data/task-summary-ego.csv) | EGO task combination summary: detailed entry counts, task episodes, reference duration, and average episode duration for 9 task combinations |

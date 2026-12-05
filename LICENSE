@@ -1,14 +1,17 @@
-数据使用许可（占位草稿）
-======================
+Data Usage License (placeholder draft)
+======================================
 
-本仓库当前为数据集介绍框架。数据集本体的版权归属、使用许可与授权口径，
-以公司正式发布时出具的书面协议为准。
+This repository currently serves as a dataset introduction framework. The
+copyright ownership, usage license, and authorization terms of the dataset
+itself are subject to the company's written agreement issued at the official
+release.
 
-正式发布前将在本文件中明确：
+Before the official release, this file will specify:
 
-- 许可协议类型（如 CC BY-NC 4.0 或公司自拟数据使用协议）；
-- 是否允许商业使用；
-- 是否需要提交使用申请及申请流程；
-- 是否允许二次分发与衍生作品。
+- License type (e.g., CC BY-NC 4.0 or a company-designed data usage agreement);
+- Whether commercial use is permitted;
+- Whether a usage application and application procedure are required;
+- Whether redistribution and derivative works are permitted.
 
-全部数据由真实人工采集，未使用仿真或合成数据。
+All data were collected by real human operators; no simulation or synthetic
+data are used.
