@@ -1,4 +1,4 @@
-# 系统与编辑器
+# System and editor
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -13,7 +13,7 @@ __pycache__/
 .venv/
 venv/
 
-# 数据与临时产物（原始数据不进仓库，仅保留汇总 CSV）
+# Data and temporary artifacts (raw data is not committed; only summary CSVs are kept)
 *.avi
 *.mkv
 *.npy
@@ -26,5 +26,5 @@ raw/
 tmp/
 *.log
 
-# 主页宣传用视频 / 图片素材在 assets/ 下保留提交
+# Promotional videos / images for the README are kept under assets/
 !assets/**

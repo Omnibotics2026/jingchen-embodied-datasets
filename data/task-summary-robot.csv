@@ -19,7 +19,7 @@ Plant care,7,2274,94.7431,149.99
 "Grasp toy, Pick doll, Pick plush figure, Grasp doll",1,2251,35.1910,56.28
 "Healthcare (medication management, expiry-date management)",1,2201,7.6300,12.48
 "Stack water bottles, Organize inventory",1,2058,96.8755,169.46
-Control appliance,3,1860,29.5685,57.23
+Appliance control,3,1860,29.5685,57.23
 "Handle cookware, Pour water / soup",1,1695,33.0428,70.18
 "Open cans / bottles, Open bottles / cans",1,1680,30.1396,64.58
 Organize inventory,4,1651,80.9671,176.55
@@ -30,23 +30,23 @@ Stir and mix,3,1616,28.3419,63.14
 "Grasp block, Carry block",1,1069,17.3279,58.35
 "Agriculture & food (pruning, seedling care)",1,1040,8.5100,29.46
 "Grasp cube, Grasp block",1,995,16.1850,58.56
-"Grasp block, Place block, Grasp Lego, Pick block, Build blocks",1,943,12.2931,46.93
+"Grasp block, Place block, Grasp Lego, Pick block, Build with blocks",1,943,12.2931,46.93
 "Add condiments, Pick ladle, Pour water / soup",1,738,20.1986,98.53
 Unwrap package,2,737,11.4124,55.75
 "Pick water bottle, Place box, Grasp apple, Grasp fruit, Pick fruit, Grasp water bottle, Grasp item, Pick snack, Arrange goods 1, Place water bottle, Stack water bottles",1,715,12.5886,63.38
 "Place bottles and jars, Organize inventory",1,638,31.8056,179.47
 "Pour water / soup, Handle cookware",1,626,16.0142,92.09
-Sweep floor,2,607,24.7171,146.59
+Sweep the floor,2,607,24.7171,146.59
 Handle cookware,2,598,7.5773,45.62
 "Grasp doll, Pick plush figure, Pick toy, Grasp toy",1,503,7.0815,50.68
 "Pick block, Place block",1,469,4.6998,36.08
 "Grasp model, Pick doll, Twist bottle cap, Place bottle cap",1,382,5.1919,48.93
-"Pick steamed bread, Pick steamed bun, Pick steamed bun, Grasp steamed bun, Pick flower roll",1,304,4.8754,57.74
+"Pick steamed bread, Pick steamed bun, Pick steamed bun, Grasp steamed bun, Pick steamed twisted roll",1,304,4.8754,57.74
 "Pick fruit, Organize inventory",1,240,8.4857,127.29
-"Pick steamed bun, Pick flower roll",1,226,3.0825,49.10
+"Pick steamed bun, Pick steamed twisted roll",1,226,3.0825,49.10
 Pick doll,1,219,0.1375,2.26
 "Pick toy, Grasp seaweed package",1,201,2.3864,42.74
-"Pick food, Pick xiaolongbao, Pick steamed bun, Pick steamed bun, Pick steamed bread, Pick flower roll",1,190,1.1735,22.23
+"Pick food, Pick xiaolongbao, Pick steamed bun, Pick steamed bun, Pick steamed bread, Pick steamed twisted roll",1,190,1.1735,22.23
 "Drop paper ball, Place paper cup",1,175,4.5621,93.85
 "Pick steamed bun, Handle cookware",1,171,4.9673,104.58
 "Pick steamed bun, Pick steamed bun",1,130,1.4235,39.42
@@ -55,7 +55,7 @@ Grasp paper ball,2,112,3.5600,114.43
 Place block,2,110,1.5322,50.14
 "Pick water bottle, Grasp water bottle, Organize inventory",1,98,2.2552,82.84
 "Pick paper ball, Waste disposal",1,98,7.1287,261.87
-"Grasp block, Pick block, Build blocks",1,78,1.6767,77.39
+"Grasp block, Pick block, Build with blocks",1,78,1.6767,77.39
 Lint-roller dusting,1,78,1.2456,57.49
 Personal cleaning,2,47,2.5110,192.33
 Toss waste paper into bin,1,40,0.5438,48.94
@@ -63,5 +63,5 @@ Toss waste paper into bin,1,40,0.5438,48.94
 Place module,2,37,2.9864,290.57
 "Grasp tool, Place tool, Put tool into bag",1,30,0.9862,118.35
 Pour water / soup,1,22,1.1903,194.78
-Pick flower roll,1,9,0.0770,30.79
+Pick steamed twisted roll,1,9,0.0770,30.79
 Grasp block,1,1,0.0052,18.66

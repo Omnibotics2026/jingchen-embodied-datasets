@@ -64,30 +64,35 @@ The real-robot teleoperation data are organized in a three-level hierarchy: **sc
 
 **Scene-level breakdown**
 
-| Scene category | Scene | Sub-scene | Task episodes | Reference duration (h) |
-| --- | --- | --- | ---: | ---: |
-| Household | Office | Executive office, office | 3,006 | 39.81 |
-|  | Healthcare | Hospital, pharmacy | 2,201 | 7.63 |
-|  | Education | Living room, study | 50,802 | 891.09 |
-|  | Household chores | Home (living room, dining room, etc.) | 518,230 | 7,040.60 |
-|  | Household chores | Room (living room, dining room, etc.) | 2,819 | 58.91 |
-|  | Pharmacy & healthcare | Pharmacy | 3,991 | 65.44 |
-|  | Household chores | Household tidying | 16,640 | 544.10 |
-|  | Household chores | Dining room | 40,003 | 877.52 |
-|  | Education & training | Block building | 1,601 | 20.21 |
-|  | Creative workshop | Candle-making workshop | 7,497 | 163.44 |
-|  | Office setting | Office | 1,860 | 29.57 |
-|  | Personal care | Beauty salon | 47 | 2.51 |
-|  | Household chores | Living room | 34 | 2.72 |
-| Industrial | Logistics | Sorting station | 87,620 | 828.82 |
-|  | Agriculture | Workshop room | 1,040 | 8.51 |
-|  | Factory | Production workshop | 257,083 | 3,482.16 |
-|  | Factory | Packaging line | 737 | 11.41 |
-|  | Factory | Assembly line | 30 | 0.99 |
-|  | Warehousing & transport | Logistics warehouse | 2,064 | 33.51 |
-| Service | Supermarket retail | Supermarket | 113,196 | 1,133.85 |
-|  | Retail & consumer goods | Supermarket | 9,164 | 313.38 |
-|  | Household chores | Household tidying | 116 | 6.86 |
+<table>
+<thead>
+<tr><th>Scene category</th><th>Scene</th><th>Sub-scene</th><th align="right">Task episodes</th><th align="right">Reference duration (h)</th></tr>
+</thead>
+<tbody>
+<tr><td align="center" rowspan="13"><strong>Household</strong></td><td>Office</td><td>Executive office, office</td><td align="right">3,006</td><td align="right">39.81</td></tr>
+<tr><td>Healthcare</td><td>Hospital, pharmacy</td><td align="right">2,201</td><td align="right">7.63</td></tr>
+<tr><td>Education</td><td>Living room, study</td><td align="right">50,802</td><td align="right">891.09</td></tr>
+<tr><td>Household chores</td><td>Home (living room, dining room, etc.)</td><td align="right">518,230</td><td align="right">7,040.60</td></tr>
+<tr><td>Household chores</td><td>Room (living room, dining room, etc.)</td><td align="right">2,819</td><td align="right">58.91</td></tr>
+<tr><td>Pharmacy &amp; healthcare</td><td>Pharmacy</td><td align="right">3,991</td><td align="right">65.44</td></tr>
+<tr><td>Household chores</td><td>Household tidying</td><td align="right">16,640</td><td align="right">544.10</td></tr>
+<tr><td>Household chores</td><td>Dining room</td><td align="right">40,003</td><td align="right">877.52</td></tr>
+<tr><td>Education &amp; training</td><td>Block building</td><td align="right">1,601</td><td align="right">20.21</td></tr>
+<tr><td>Creative workshop</td><td>Candle-making workshop</td><td align="right">7,497</td><td align="right">163.44</td></tr>
+<tr><td>Office setting</td><td>Office</td><td align="right">1,860</td><td align="right">29.57</td></tr>
+<tr><td>Personal care</td><td>Beauty salon</td><td align="right">47</td><td align="right">2.51</td></tr>
+<tr><td>Household chores</td><td>Living room</td><td align="right">34</td><td align="right">2.72</td></tr>
+<tr><td align="center" rowspan="6"><strong>Industrial</strong></td><td>Logistics</td><td>Sorting station</td><td align="right">87,620</td><td align="right">828.82</td></tr>
+<tr><td>Agriculture</td><td>Workshop room</td><td align="right">1,040</td><td align="right">8.51</td></tr>
+<tr><td>Factory</td><td>Production workshop</td><td align="right">257,083</td><td align="right">3,482.16</td></tr>
+<tr><td>Factory</td><td>Packaging line</td><td align="right">737</td><td align="right">11.41</td></tr>
+<tr><td>Factory</td><td>Assembly line</td><td align="right">30</td><td align="right">0.99</td></tr>
+<tr><td>Warehousing &amp; transport</td><td>Logistics warehouse</td><td align="right">2,064</td><td align="right">33.51</td></tr>
+<tr><td align="center" rowspan="3"><strong>Service</strong></td><td>Supermarket retail</td><td>Supermarket</td><td align="right">113,196</td><td align="right">1,133.85</td></tr>
+<tr><td>Retail &amp; consumer goods</td><td>Supermarket</td><td align="right">9,164</td><td align="right">313.38</td></tr>
+<tr><td>Household chores</td><td>Household tidying</td><td align="right">116</td><td align="right">6.86</td></tr>
+</tbody>
+</table>
 
 ### 2.2 Egocentric (EGO) First-Person Data
 
@@ -95,12 +100,12 @@ The EGO first-person data cover four scene categories: **Household, Industrial, 
 
 | Project | Scene category | Scene | Sub-scene | Task episodes | Reference duration (h) |
 | --- | --- | --- | --- | ---: | ---: |
-| DJI (Action 5 Pro / Action 6) | Household | Household chores | Home, desktop |  | 3,330.21 |
+| DJI (Action 5 Pro / Action 6) | Household | Household chores | Home, tabletop |  | 3,330.21 |
 | RGB with depth | Household | Household chores | Home |  | 877.87 |
 | RGB | Household | Household chores | Home |  | 2,491.22 |
 | Insta360 | Household | Office | Home |  | 3,513.67 |
 | Spatial capture | Education / Industrial / Household / Service | School; factory; office; foyer; workshop; healthcare; room | Teaching space; warehouse; factory workshop; personal work area; semi-outdoor transition area; administrative support area; creative workshop; healthcare service space; indoor space |  | 692.06 |
-| EGO-EXO | Industrial / Service / Household | Household chores; healthcare; factory; shop; food store | Education-office-residential; medical (hospital, pharmacy); warehousing logistics (food); retail shops (supermarket, store); life-services repair (hardware, repair); food categories (pastry, restaurant); production workshop; industrial manufacturing workshop |  | 747.80 |
+| EGO-EXO | Industrial / Service / Household | Household chores; healthcare; factory; shop; food store | Education, office, residential; medical (hospital, pharmacy); warehousing logistics (food); retail shops (supermarket, store); life-services repair (hardware, repair); food categories (pastry, restaurant); production workshop; industrial manufacturing workshop |  | 747.80 |
 | Data-collection glove | Industrial / Service / Household | Factory; pharmacy & healthcare; household chores; education & training; retail & consumer goods | Production workshop; assembly line; pharmacy; household tidying; toy house; supermarket | 5,736 | 86.67 |
 | Data-collection glove V3 | Industrial / Service / Household | Factory; office setting; pharmacy & healthcare; household chores; education & training; retail & consumer goods | Production workshop; office; pharmacy; home; toy house; supermarket | 556 | 4.31 |
 
@@ -144,20 +149,20 @@ The real-robot teleoperation data cover **16 configurations**, all collected at 
 | ---: | --- | --- | --- | :---: | --- | --- | --- | --- | ---: | ---: | ---: |
 | 1 | KUAVO |  | Gripper / dexterous hand (two groups) | No | 1 head, 2 wrist | 848×480 | 1 head, 2 wrist | 848×480 | 12 | 1,026,881 | 13,342.84 |
 | 2 | ROKAE single-arm AR5 + DH-Robotics | Single-arm | Desktop single arm + gripper | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 10 | 10,606 | 180.33 |
-| 3 | ROKAE single-arm AR5 + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 6 | 2,502 | 48.43 |
+| 3 | ROKAE single-arm AR5 + Inspire Robots | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 6 | 2,502 | 48.43 |
 | 4 | ROKAE single-arm CR7 + DH-Robotics | Single-arm | Desktop single arm + gripper | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 9 | 9,014 | 216.91 |
-| 5 | ROKAE single-arm CR7 + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 2 | 21 | 0.18 |
+| 5 | ROKAE single-arm CR7 + Inspire Robots | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 2 | 21 | 0.18 |
 | 6 | ROKAE single-arm SR5 + DexRobot | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 1 | 37 | 1.16 |
 | 7 | ROKAE single-arm SR5 + BrainCo | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 5 | 4,263 | 72.41 |
-| 8 | ROKAE single-arm SR5 + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 7 | 8,522 | 165.18 |
+| 8 | ROKAE single-arm SR5 + Inspire Robots | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 7 | 8,522 | 165.18 |
 | 9 | ROKAE dual-arm AR5 + DH-Robotics | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 10 | 9,674 | 303.45 |
-| 10 | ROKAE dual-arm AR5 + Inspire | Dual-arm | Desktop dual arm + dexterous hand | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 5 | 2,861 | 68.43 |
-| 11 | UR single-arm UR7e + Inspire | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 5 | 1,535 | 18.46 |
-| 12 | UR dual-arm UR7e + pika | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 9 | 7,688 | 211.03 |
+| 10 | ROKAE dual-arm AR5 + Inspire Robots | Dual-arm | Desktop dual arm + dexterous hand | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 5 | 2,861 | 68.43 |
+| 11 | UR single-arm UR7e + Inspire Robots | Single-arm | Desktop single arm + dexterous hand | Yes | 1 wrist | 640×480 | 1 wrist | 640×480 | 5 | 1,535 | 18.46 |
+| 12 | UR dual-arm UR7e + Pika | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 9 | 7,688 | 211.03 |
 | 13 | UR dual-arm UR7e + DH-Robotics | Dual-arm | Desktop dual arm + gripper | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 8 | 7,266 | 209.23 |
-| 14 | UR dual-arm UR7e + Inspire | Dual-arm | Desktop dual arm + dexterous hand | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 8 | 21,077 | 562.26 |
-| 15 | UR modular dual-arm UR7e + pika | Modular dual-arm | Desktop dual arm + gripper | Yes | 2 wrist | 640×480 | 2 wrist | 640×480 | 5 | 2,292 | 37.98 |
-| 16 | UR modular dual-arm UR7e + Inspire | Modular dual-arm | Desktop dual arm + dexterous hand | Yes | 2 wrist | 640×480 | 2 wrist | 640×480 | 6 | 5,542 | 124.75 |
+| 14 | UR dual-arm UR7e + Inspire Robots | Dual-arm | Desktop dual arm + dexterous hand | Yes | 1 head / 2 wrist | 640×480 | 1 head / 2 wrist | 640×480 | 8 | 21,077 | 562.26 |
+| 15 | UR modular dual-arm UR7e + Pika | Modular dual-arm | Desktop dual arm + gripper | Yes | 2 wrist | 640×480 | 2 wrist | 640×480 | 5 | 2,292 | 37.98 |
+| 16 | UR modular dual-arm UR7e + Inspire Robots | Modular dual-arm | Desktop dual arm + dexterous hand | Yes | 2 wrist | 640×480 | 2 wrist | 640×480 | 6 | 5,542 | 124.75 |
 |  | **Total** |  |  |  |  |  |  |  | **108** | **1,119,781** | **15,563.03** |
 
 **KUAVO end-effector breakdown**
@@ -220,7 +225,7 @@ Based on the 108 task names in the real-robot teleoperation data and the task na
 
 - **Household tidying & storage**: tidying, storing, folding clothes, book organizing, placing modules, placing boxes, arranging / stacking water bottles, arranging bottles and jars, storing fruit / goods, storing tools, placing paper cups / paper balls, plant care
 - **Cleaning & sweeping**: cleaning, floor sweeping, waste disposal, tossing waste paper into the bin, grasping paper balls, lint-roller dusting, personal cleaning
-- **Dining & kitchen operations**: cookware handling, pouring water / soup, stirring and mixing, opening cans / bottles, adding condiments, grasping ladles, grasping pot lids, plating / fruit plating, picking steamed buns, steamed twisted rolls, steamed bread, and xiaolongbao, grasping food, picking seaweed packages
+- **Dining & kitchen operations**: cookware handling, pouring water / soup, stirring and mixing, opening cans / bottles, adding condiments, grasping ladles, grasping pot lids, plating / fruit plating, grasping steamed buns, steamed twisted rolls, steamed bread, and xiaolongbao, grasping food, picking seaweed packages
 - **Object grasping & retail stocking**: grasping / picking fruit (apples, bananas, potatoes, etc.), water bottles, batteries, snacks, eggs, parts and loose items; stocking / arranging goods, inventory organizing; grasping toys, dolls, plush figures, cosmetics, models, pipes, clips, and other objects
 - **Factory assembly & loading/unloading**: feeding, unloading, assembling tools, picking parts, packing parts, twisting bottle caps, placing bottle caps, putting tools into a bag, arranging / storing tools, unwrapping packages, removing packaging bags, picking up rubber tubes
 - **Logistics sorting & carrying**: parcel sorting, barcode scanning, grasping / carrying blocks, grasping cubes, carrying building blocks, rubber tube handling

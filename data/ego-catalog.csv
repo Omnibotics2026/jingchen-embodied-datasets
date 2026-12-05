@@ -1,5 +1,5 @@
 ﻿Project,Scene category,Scene,Sub-scene,Task description,End effector,Force/tactile,Cameras (count & placement),Camera resolution,Depth cameras (count & placement),Depth resolution,Frame rate,Task episodes,Reference duration (h),Avg. episode duration (s)
-DJI (Action 5 Pro / Action 6),Household,Household chores,"Home, desktop",,Human hand,No,1 head,,,,,,3330.21,
+DJI (Action 5 Pro / Action 6),Household,Household chores,"Home, tabletop",,Human hand,No,1 head,,,,,,3330.21,
 RGB with depth,Household,Household chores,Home,,Human hand,,1 head,,,,,,877.87,
 RGB,Household,Household chores,Home,,Human hand,,1 head,,,,,,2491.22,
 Insta360,Household,Office,Home,,,,,,,,,,3513.67,
@@ -12,7 +12,7 @@ Spatial capture,Household,Office,Administrative support area,,None,,1 handheld,,
 Spatial capture,Service,Workshop,Creative workshop,,None,,1 handheld,,,,,,,
 Spatial capture,Service,Healthcare,Healthcare service space,,None,,1 handheld,,,,,,,
 Spatial capture,Household,Room,Indoor space,,None,,1 handheld,,,,,,,
-EGO-EXO,Household,Household chores,Education-office-residential,,,,,,,,,,747.8,
+EGO-EXO,Household,Household chores,"Education, office, residential",,,,,,,,,,747.8,
 EGO-EXO,Service,Healthcare,"Medical (hospital, pharmacy)",,,,,,,,,,,
 EGO-EXO,Industrial,Factory,Warehousing logistics (food),,,,,,,,,,,
 EGO-EXO,Service,Shop,"Retail shops (supermarket, store)",,,,,,,,,,,
@@ -24,11 +24,11 @@ Data-collection glove,Industrial,Factory,Production workshop,"Assemble tools, Pi
 Data-collection glove,Industrial,Factory,Assembly line,Pack parts,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,354,5.8007,58.99
 Data-collection glove,Household,Pharmacy & healthcare,Pharmacy,Pick medicine bottle,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,1314,20.1667,55.25
 Data-collection glove,Household,Household chores,Household tidying,Fold clothes,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,458,6.5855,51.76
-Data-collection glove,Household,Education & training,Toy house,Build blocks,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,1313,19.9961,54.83
+Data-collection glove,Household,Education & training,Toy house,Build with blocks,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,1313,19.9961,54.83
 Data-collection glove,Service,Retail & consumer goods,Supermarket,Pick egg,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,14,0.2461,63.28
 Data-collection glove V3,Industrial,Factory,Production workshop,"Twist bottle cap, Pick rubber tube, Pick part",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,179,1.8558,37.32
 Data-collection glove V3,Household,Office setting,Office,"Press button, Insert power strip, Insert socket, Insert plug board",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,140,0.546,14.04
 Data-collection glove V3,Household,Pharmacy & healthcare,Pharmacy,Pick medicine bottle,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,59,0.9174,55.97
 Data-collection glove V3,Household,Household chores,Home,"Twist door lock, Twist key",Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,70,0.2784,14.32
-Data-collection glove V3,Household,Education & training,Toy house,Build blocks,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,38,0.4643,43.98
+Data-collection glove V3,Household,Education & training,Toy house,Build with blocks,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,38,0.4643,43.98
 Data-collection glove V3,Service,Retail & consumer goods,Supermarket,Pick egg,Human hand,Yes,1 head,1920×1080,1 head,848×480,30fps,70,0.2501,12.86
