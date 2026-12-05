@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Omnibotics Embodied AI Datasets" width="100%">
+  <img src="assets/banner.png" alt="Omnibotics" width="100%">
 
-  # Omnibotics Embodied AI Datasets
+  # Omnibotics
 
-  **Omnibotics Embodied AI Datasets** · Real-robot teleoperation · Egocentric (EGO) first-person · Collected by real human operators
+  **Omnibotics** · Real-robot teleoperation · Egocentric (EGO) first-person · Collected by real human operators
 
   ![robots](https://img.shields.io/badge/Robot%20configurations-16-1f6feb?style=flat-square)
   ![robot-episodes](https://img.shields.io/badge/Teleoperation%20episodes-1,119,781-1f6feb?style=flat-square)
