@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Jingchen Embodied AI Datasets" width="100%">
+  <img src="assets/banner.png" alt="Omnibotics Embodied AI Datasets" width="100%">
 
-  # Jingchen Embodied AI Datasets
+  # Omnibotics Embodied AI Datasets
 
-  **Jingchen Embodied AI Datasets** · Real-robot teleoperation · Egocentric (EGO) first-person · Collected by real human operators
+  **Omnibotics Embodied AI Datasets** · Real-robot teleoperation · Egocentric (EGO) first-person · Collected by real human operators
 
   ![robots](https://img.shields.io/badge/Robot%20configurations-16-1f6feb?style=flat-square)
   ![robot-episodes](https://img.shields.io/badge/Teleoperation%20episodes-1,119,781-1f6feb?style=flat-square)
@@ -267,6 +267,10 @@ Data field specifications, units, coordinate-system definitions, sampling alignm
 ---
 
 ## 7. Samples and Access
+
+**Commercial Licensing & Sample Requests**
+
+Distributed globally by **OMNIBOTICS LTD** (Registered in England & Wales, Company No. 17431902). To request free raw evaluation samples (HDF5 / LeRobot format) or custom data collection, contact **data@omnibotics.ai** (or **tech@omnibotics.ai**) | Web: [www.omnibotics.ai](https://www.omnibotics.ai).
 
 > The slot below will show a preview of the sample data pack; sample data packs and the download entry will be opened at the official release.
 
